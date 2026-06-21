@@ -1,0 +1,27 @@
+node ("sfdc-server") {
+  try {
+    stage('Checkout') {
+      sh 'pwd'
+      checkout scm
+    }
+    stage('RemoveContainer'){
+      sh 'docker stop renweb_build || true'
+      sh 'docker rm renweb_build || true'
+      sh 'docker ps -a'
+    }
+    stage('RemoveImage'){
+      sh 'docker rmi renweb:build || true'
+      sh 'docker images'
+    }
+    stage('BuildImage') {
+      sh 'cp /data/renweb/.env /var/lib/jenkins/workspace/Rentrack_Test_jenkinsTest/renweb/renweb-backend'
+      sh 'docker build -t renweb:build --no-cache .'
+    }
+    stage('RunContainer'){
+      sh 'docker run --name renweb_build -it -d -p 3001:3000 renweb:build'
+    }
+  }
+  catch (err) {
+    throw err
+  }
+}

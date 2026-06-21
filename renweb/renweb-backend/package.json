@@ -1,0 +1,31 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Production.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 0",
+    "start-production": "node Production",
+    "start-development": "node Development"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "basic-ftp": "^4.6.6",
+    "bcrypt": "^5.0.1",
+    "deasync": "^0.1.20",
+    "dotenv": "^8.2.0",
+    "express": "^4.18.1",
+    "express-pg-session": "^1.1.0",
+    "express-session": "^1.17.1",
+    "formidable": "^1.2.2",
+    "mssql": "^7.2.1",
+    "node": "^17.7.2",
+    "nodemailer": "^6.7.0",
+    "pg": "^8.3.0",
+    "postgres": "^2.0.0-beta.4",
+    "postgres-large-object": "^1.0.5",
+    "sqlstring": "^2.3.2",
+    "xlsx-js-style": "^1.2.0"
+  }
+}

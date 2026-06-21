@@ -1,0 +1,126 @@
+table {
+  font-family: Arial, Helvetica, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+  word-break: break-word;
+  table-layout: fixed;
+}
+
+table td,
+table th {
+  border: 1px solid #57595a;
+  padding: 4px;
+}
+
+/*table tr:nth-child(even) {
+  background-color: #464444;
+}*/
+
+table tr:hover {
+  background-color: #585555;
+}
+.clickable {
+  cursor: pointer;
+}
+
+table th {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  text-align: center;
+  background-color: #464444;
+  color: white;
+}
+
+table td {
+  padding-top: 8px;
+  padding-bottom: 8px;
+  text-align: center;
+  color: white;
+  font-size: 50;
+}
+
+.snagStatusYellow{
+  background-color: #f6f660;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.snagStatusYellow td{
+  color: black;
+}
+
+.snagStatusYellow :hover{
+  color: white;
+}
+
+.snagStatusGreen{
+  background-color: #69d801;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.snagStatusGreen td{
+  color: black;
+}
+
+.snagStatusGreen :hover{
+  color: white;
+}
+
+.snagStatusOrange{
+  background-color: orange;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.snagStatusOrange td {
+  color: black;
+}
+
+.snagStatusOrange :hover{
+  color: white;
+}
+
+.snagStatusPurple{
+  background-color: #c1adf7;
+  font-weight: bold;
+  cursor: pointer;
+}
+.snagStatusPurple td{
+  color: black;
+}
+.snagStatusPurple :hover{
+  color: white;
+}
+
+.snagStatusBlack{
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.black{
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.red{
+  background-color: #fc6565;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.yellow{
+  background-color: #f6f660;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+.green{
+  background-color: #69d801;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
